@@ -1,0 +1,8 @@
+---
+- name: Playbook de teste para a nova role
+  hosts: localhost
+  connection: localhost
+  gather_gacts: false
+
+  roles:
+    - hello_word

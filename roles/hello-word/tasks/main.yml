@@ -1,0 +1,4 @@
+---
+- name: Imprimir mensagem de teste da role
+  ansible.builtin.debug:
+    msg: "A role hello_word foi executada com sucesso."
