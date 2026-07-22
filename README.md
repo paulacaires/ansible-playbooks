@@ -40,3 +40,5 @@ Crie ou atualize um Job Template apontando para o novo playbook.
 O Ansible Galaxy atua como o "gerenciador de pacotes" do Ansible. É necessário para as roles.
 
 sudo apt install ansible -y
+
+ansible-playbook --syntax-check site.yml
